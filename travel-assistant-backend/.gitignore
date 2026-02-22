@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependencies
+node_modules
+
+# Build
+dist
+
+# Env (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Google 服務帳號金鑰（勿提交）
+*-credentials.json
+*-service-account*.json
+
+# Editor
+.vscode
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Test
+coverage
+
+# 行程資料（勿提交）
+data/

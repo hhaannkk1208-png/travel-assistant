@@ -1,0 +1,100 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--wabi-bg);
+}
+
+.banner {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.banner-ok {
+  background: color-mix(in srgb, var(--wabi-success) 18%, var(--wabi-bg));
+  color: var(--wabi-success);
+}
+
+.banner-error {
+  background: color-mix(in srgb, var(--wabi-error) 18%, var(--wabi-bg));
+  color: var(--wabi-error);
+}
+
+.header {
+  padding: 0.875rem 1.25rem;
+  border-bottom: 1px solid var(--wabi-border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--wabi-card);
+  box-shadow: var(--wabi-shadow);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--wabi-text);
+}
+
+.header-page-title {
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.nav-bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5rem 0;
+  padding-bottom: calc(0.5rem + env(safe-area-inset-bottom, 0));
+  min-height: 56px;
+  background: var(--wabi-card);
+  border-top: 1px solid var(--wabi-border-light);
+  box-shadow: 0 -1px 3px rgba(44, 44, 44, 0.06);
+}
+
+.nav-bottom button {
+  min-height: 44px;
+  min-width: 72px;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  color: var(--wabi-text-secondary);
+  cursor: pointer;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  border-radius: var(--wabi-radius-sm);
+}
+
+.nav-bottom button:hover {
+  color: var(--wabi-text);
+}
+
+.nav-bottom button.active {
+  background: color-mix(in srgb, var(--wabi-accent) 14%, transparent);
+  color: var(--wabi-accent);
+  font-weight: 500;
+}
+
+.main {
+  flex: 1;
+  padding: 1.25rem 1rem;
+  padding-bottom: calc(1.25rem + 56px + env(safe-area-inset-bottom, 0));
+  overflow-y: auto;
+  position: relative;
+}
+
+.page-hidden {
+  display: none;
+}
+
+.page-visible {
+  display: block;
+}

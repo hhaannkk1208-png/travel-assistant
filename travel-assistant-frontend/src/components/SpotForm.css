@@ -1,0 +1,56 @@
+.spot-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--wabi-border-light);
+  border-radius: var(--wabi-radius);
+  background: var(--wabi-card);
+  box-shadow: var(--wabi-shadow);
+}
+
+.spot-form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.spot-form label {
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.spot-form select,
+.spot-form input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--wabi-border);
+  border-radius: var(--wabi-radius-sm);
+  font-size: 1rem;
+  background: var(--wabi-bg);
+  color: var(--wabi-text);
+}
+
+.spot-form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.spot-form-actions button {
+  padding: 0.5rem 1rem;
+  border-radius: var(--wabi-radius-sm);
+  cursor: pointer;
+  font-size: 0.9375rem;
+}
+
+.spot-form-actions button[type="submit"] {
+  background: var(--wabi-accent);
+  color: var(--wabi-card);
+  border: none;
+}
+
+.spot-form-actions button[type="button"] {
+  background: var(--wabi-bg);
+  border: 1px solid var(--wabi-border);
+  color: var(--wabi-text);
+}

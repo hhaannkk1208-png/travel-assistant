@@ -1,0 +1,68 @@
+.spots-page {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.spots-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--wabi-text);
+}
+
+.spots-categories h3,
+.spots-list h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: var(--wabi-text);
+}
+
+.category-tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.category-tab {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--wabi-border);
+  background: var(--wabi-card);
+  color: var(--wabi-text);
+  cursor: pointer;
+  border-radius: var(--wabi-radius-sm);
+  font-size: 1rem;
+}
+
+.category-tab.active {
+  background: color-mix(in srgb, var(--wabi-accent) 14%, var(--wabi-card));
+  color: var(--wabi-accent);
+  border-color: var(--wabi-accent);
+}
+
+.category-hint {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.add-spot-btn {
+  padding: 0.5rem 1rem;
+  background: color-mix(in srgb, var(--wabi-accent) 10%, var(--wabi-card));
+  border: 1px solid var(--wabi-accent);
+  color: var(--wabi-accent);
+  border-radius: var(--wabi-radius-sm);
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.add-spot-btn:hover {
+  background: color-mix(in srgb, var(--wabi-accent) 18%, var(--wabi-card));
+}
+
+.spots-empty {
+  color: var(--wabi-text-secondary);
+  font-size: 0.9375rem;
+  margin: 0.5rem 0;
+}

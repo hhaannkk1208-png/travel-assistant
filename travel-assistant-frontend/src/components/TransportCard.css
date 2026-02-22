@@ -1,0 +1,57 @@
+.transport-card {
+  border: none;
+  padding: 0.75rem 0;
+}
+
+.transport-card-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.transport-card .field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.transport-card label {
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.transport-card select,
+.transport-card input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--wabi-border);
+  border-radius: var(--wabi-radius-sm);
+  font-size: 1rem;
+  min-width: 120px;
+  background: var(--wabi-card);
+  color: var(--wabi-text);
+}
+
+.transport-card-line {
+  margin-top: 0.75rem;
+  border-bottom: 1px solid var(--wabi-border-light);
+}
+
+.transport-auto-btn {
+  padding: 0.5rem 1rem;
+  background: color-mix(in srgb, var(--wabi-accent) 10%, var(--wabi-card));
+  border: 1px solid var(--wabi-accent);
+  color: var(--wabi-accent);
+  border-radius: var(--wabi-radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.transport-auto-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--wabi-accent) 18%, var(--wabi-card));
+}
+
+.transport-auto-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

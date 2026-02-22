@@ -1,0 +1,95 @@
+.spot-card {
+  border: 1px solid var(--wabi-border-light);
+  border-radius: var(--wabi-radius);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: var(--wabi-card);
+  box-shadow: var(--wabi-shadow);
+}
+
+.spot-card--editing .spot-card-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.spot-card--editing .spot-card-fields input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--wabi-border);
+  border-radius: var(--wabi-radius-sm);
+  background: var(--wabi-bg);
+  color: var(--wabi-text);
+}
+
+.spot-card-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.spot-card-remove {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: var(--wabi-text-secondary);
+  padding: 0;
+  line-height: 1;
+}
+
+.spot-card-remove:hover {
+  color: var(--wabi-error);
+}
+
+.spot-card-body {
+  flex: 1;
+}
+
+.spot-card-maps {
+  background: none;
+  border: none;
+  color: var(--wabi-accent);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+}
+
+.spot-card-name {
+  font-weight: 600;
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--wabi-text);
+}
+
+.spot-card-notes {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.spot-card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.spot-card-actions button {
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--wabi-radius-sm);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.spot-card-add-trip {
+  background: color-mix(in srgb, var(--wabi-success) 18%, var(--wabi-card));
+  color: var(--wabi-success);
+  border: 1px solid var(--wabi-success);
+}
+
+.spot-card-edit {
+  background: var(--wabi-bg);
+  border: 1px solid var(--wabi-border);
+  color: var(--wabi-text);
+}

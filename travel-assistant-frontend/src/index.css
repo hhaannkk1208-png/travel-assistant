@@ -1,0 +1,33 @@
+/* 侘寂風配色與變數 */
+:root {
+  --wabi-bg: #F5F1EB;
+  --wabi-card: #FAF8F5;
+  --wabi-text: #2C2C2C;
+  --wabi-text-secondary: #6B6B6B;
+  --wabi-border: #D4CFC4;
+  --wabi-border-light: #E5E0D5;
+  --wabi-accent: #A67C52;
+  --wabi-success: #6B7B6B;
+  --wabi-error: #9B6B6B;
+  --wabi-radius: 10px;
+  --wabi-radius-sm: 8px;
+  --wabi-shadow: 0 1px 3px rgba(44, 44, 44, 0.06);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans TC', system-ui, sans-serif;
+  line-height: 1.5;
+  background: var(--wabi-bg);
+  color: var(--wabi-text);
+}
+
+#root {
+  min-height: 100vh;
+}

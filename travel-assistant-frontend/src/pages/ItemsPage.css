@@ -1,0 +1,41 @@
+.items-page {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.items-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--wabi-text);
+}
+
+.add-item-btn {
+  width: 3rem;
+  height: 3rem;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px dashed var(--wabi-border);
+  background: var(--wabi-card);
+  color: var(--wabi-text-secondary);
+  border-radius: var(--wabi-radius-sm);
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.add-item-btn:hover {
+  color: var(--wabi-text);
+  background: var(--wabi-border-light);
+}
+
+.items-empty {
+  color: var(--wabi-text-secondary);
+  font-size: 0.9375rem;
+  margin: 0.5rem 0;
+}

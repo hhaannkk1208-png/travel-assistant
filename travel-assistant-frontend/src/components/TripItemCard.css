@@ -1,0 +1,181 @@
+.trip-item-card {
+  border: 1px solid var(--wabi-border-light);
+  border-radius: var(--wabi-radius);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: var(--wabi-card);
+  box-shadow: var(--wabi-shadow);
+}
+
+.trip-item-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.trip-item-card-title {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--wabi-text);
+}
+
+.trip-item-card-remove {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--wabi-text-secondary);
+  padding: 0 0.25rem;
+}
+
+.trip-item-card-remove:hover {
+  color: var(--wabi-error);
+}
+
+.trip-item-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.trip-item-fields .field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.trip-item-fields label {
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.trip-item-fields input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--wabi-border);
+  border-radius: var(--wabi-radius-sm);
+  font-size: 1rem;
+  background: var(--wabi-bg);
+  color: var(--wabi-text);
+}
+
+.trip-item-actions {
+  margin-top: 0.25rem;
+}
+
+.maps-btn {
+  padding: 0.5rem 1rem;
+  background: var(--wabi-bg);
+  border: 1px solid var(--wabi-border);
+  color: var(--wabi-accent);
+  border-radius: var(--wabi-radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.maps-btn:hover {
+  background: var(--wabi-border-light);
+}
+
+.trip-item-import-spot {
+  margin-top: 0.5rem;
+}
+
+.trip-item-import-label {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--wabi-text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.trip-item-import-select {
+  width: 100%;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--wabi-border);
+  border-radius: var(--wabi-radius-sm);
+  font-size: 0.875rem;
+  background: var(--wabi-card);
+  color: var(--wabi-text);
+}
+
+/* 簡潔卡片樣式（景點卡風格） */
+.trip-item-card--compact .trip-item-card-header {
+  margin-bottom: 0.25rem;
+}
+
+.trip-item-card-compact {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.trip-item-card-compact-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.trip-item-card-depart-wrap {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--wabi-accent);
+  margin-bottom: 0.35rem;
+  letter-spacing: 0.02em;
+}
+
+.trip-item-card-maps-link {
+  background: none;
+  border: none;
+  color: var(--wabi-accent);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+}
+
+.trip-item-card-depart {
+  display: inline-block;
+  margin-left: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--wabi-text-secondary);
+}
+
+.trip-item-card-notes {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.trip-item-card-compact-actions {
+  flex-shrink: 0;
+}
+
+.trip-item-card-edit-btn {
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--wabi-radius-sm);
+  font-size: 0.875rem;
+  cursor: pointer;
+  background: var(--wabi-bg);
+  border: 1px solid var(--wabi-border);
+  color: var(--wabi-text);
+}
+
+.trip-item-card-edit-btn:hover {
+  background: var(--wabi-border-light);
+}
+
+.trip-item-done-btn {
+  margin-left: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--wabi-radius-sm);
+  font-size: 0.875rem;
+  cursor: pointer;
+  background: color-mix(in srgb, var(--wabi-accent) 14%, var(--wabi-card));
+  border: 1px solid var(--wabi-accent);
+  color: var(--wabi-accent);
+}
+
+.trip-item-done-btn:hover {
+  filter: brightness(0.92);
+}

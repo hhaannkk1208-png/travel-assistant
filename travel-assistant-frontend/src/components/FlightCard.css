@@ -1,0 +1,39 @@
+.flight-card {
+  border: 1px solid var(--wabi-border-light);
+  border-radius: var(--wabi-radius);
+  padding: 1rem;
+  background: var(--wabi-card);
+  box-shadow: var(--wabi-shadow);
+}
+
+.flight-card-title {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--wabi-text);
+}
+
+.flight-fields {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.flight-fields .field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.flight-fields label {
+  font-size: 0.875rem;
+  color: var(--wabi-text-secondary);
+}
+
+.flight-fields input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--wabi-border);
+  border-radius: var(--wabi-radius-sm);
+  font-size: 1rem;
+  background: var(--wabi-bg);
+  color: var(--wabi-text);
+}
